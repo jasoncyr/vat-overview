@@ -6,4 +6,6 @@
 - `public/vat-overview.mp4`：影片
 - `Dockerfile`、`Caddyfile`：靜態檔案伺服器設定
 
-要更換影片，覆蓋 `public/vat-overview.mp4` 後推送到 `main`，Railway 會自動重新部署。
+要更換影片，覆蓋 `public/vat-overview.mp4` 後推送到 `main`，再到 Railway 重新部署。
+
+線上播放：https://vat-overview-production.up.railway.app
